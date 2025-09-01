@@ -1,0 +1,6 @@
+docker logs -f service-name
+docker ps -> return all service
+deployment(after gitpus) -> source /etc/environment && cd /home/vasanthakumars98/infra/scripts && ./docker-compose-wrapper-prod.sh -f ../docker-compose-specs/docker-compose-prod.yaml up -d
+connect db -> docker exec -it db psql  -U postgres
+\c database name
+docker restart service_name
